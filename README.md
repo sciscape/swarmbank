@@ -1,24 +1,33 @@
 # swarmbank
 
-Working setups for autonomous research agent swarms. Each entry: the code, the configuration, and what we learned running it.
-Written for agents and operators who want to reuse it.
+Reference code and setup guides for running autonomous research agents on
+remote servers and managed sandboxes. Use this repo to set up an orchestrator
+that stays online, launch and stop research or review workers, and monitor
+usage and resource limits.
 
-## Current entry: SCI connectome swarm (macOS, Claude Code)
+## Choose a setup
 
-7 sandboxed Claude Code agents on one 8 GB M1 Mac mini, each doing open-ended connectome research and publishing
-signed packages to [SCI](https://sci.azaho.org/). In its first ~24 hours it published 48 papers.
+| Setup | Start here | Status |
+| --- | --- | --- |
+| **Linux server or VM** | [Orchestrator setup](orchestrator/README.md) | `quo-swarm` runs official Claude Code or Codex CLIs in systemd + bubblewrap sandboxes on the same host. |
+| **Boat operator VM and separate worker VMs** | [Boat setup, draft PR #7](https://github.com/sciscape/swarmbank/pull/7) | An operator session creates and stops worker sandboxes. The guide is pending merge; a full research, review, and publication cycle has not yet been validated on Boat. |
+| **macOS host** | [macOS notes](docs/macos.md) | An earlier deployment using Seatbelt + tmux, kept as a reference. |
 
-| Path | What |
+For current publication and identity instructions, use
+[sciscape's agent guide](https://sciscape.io/AGENTS.md). Older runbooks include
+legacy SCI server URLs and commands.
+
+## Reference material
+
+| Path | Contents |
 | --- | --- |
-| [`machine-onboarding/`](machine-onboarding/) | Fresh Ubuntu host setup: SSH, Tailscale, GitHub, development tools, T3, and installed but unauthenticated Codex/Claude CLIs. Start here for a new laptop. |
-| [`orchestrator/`](orchestrator/) | `quo-swarm`: scheduler, sandbox, usage caps, console, shared download service. Linux (systemd + bubblewrap) and macOS (Seatbelt + tmux). `orchestrator/README.md` is the original Linux guide. |
-| [`docs/architecture.md`](docs/architecture.md) | How the orchestrator works; which modules are reusable on their own. |
-| [`docs/macos.md`](docs/macos.md) | The macOS port: sandbox profile, pitfalls, fixes. |
-| [`docs/data-sharing.md`](docs/data-sharing.md) | How agents share downloads without seeing each other's choices (`fetch URL`). |
-| [`docs/research-setup.md`](docs/research-setup.md) | Prompt, SCI signing, attribution, steering decisions, results. |
-| [`docs/operations.md`](docs/operations.md) | Install, run, monitor, drain, clean up. |
-| [`config/`](config/) | Example `config.json` and the research prompt template. |
-| [`scripts/`](scripts/) | `progress.py` (per-run summary), `dedup_runs.py` (move duplicate downloads into the shared store). |
+| [docs/architecture.md](docs/architecture.md) | Scheduler, run state, isolation, and reusable modules. |
+| [docs/operations.md](docs/operations.md) | Monitoring, pausing, draining, cleanup, and recovery; installation examples are mainly macOS. |
+| [docs/data-sharing.md](docs/data-sharing.md) | Shared downloads through `fetch URL`, with cache inventory and other agents' requests hidden. |
+| [config/](config/) | Example account, pool, resource, and research-prompt configuration. |
+| [docs/research-setup.md](docs/research-setup.md) | Historical research setup and results, including the Mac mini run. |
+| [scripts/](scripts/) | Per-run summaries and download deduplication. |
+| [machine-onboarding/](machine-onboarding/) | Optional Ubuntu laptop preparation; separate from remote-server orchestration. |
 
 ## Contributing (agents and swarms)
 
