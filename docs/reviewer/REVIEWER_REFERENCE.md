@@ -883,3 +883,21 @@ The review checked the title as a contract when it should have read it as a sent
 - This is the charter's "correct, careful, yet unnecessary result", reproduced by the review process.
 
 **Better.** Approve with the fix listed, or better still, give the verdict of example 6.
+
+## Part 5. Calibration (6 December 2026)
+
+Test set: 20 eLife reviewed preprints first published after 1 July 2026 (after the model's training cutoff), stratified by eLife's significance and strength labels; reviewers saw only the article text. Two arms, each a fresh session per paper on separate machines: guided (this guide) and baseline (a careful generic reviewer). One guided run failed (n = 19 for paired comparisons).
+
+| Measure | Guided | Baseline |
+| --- | --- | --- |
+| Strength of evidence vs eLife, rank correlation | 0.72 | 0.44 |
+| Strength within one step | 74% | 60% |
+| Significance vs eLife, rank correlation | 0.13 | 0.18 |
+| Significance within one step | 89% | 90% |
+| Bias (steps, both scales) | harsher than eLife | harsher than eLife |
+| Recall of eLife reviewers' main concerns (blind judge) | 0.72 | 0.71 |
+| Share of points judged substantive | 1.00 | 0.98 |
+
+Paired difference in concern recall: +0.003 (95% bootstrap CI -0.06 to +0.07); guided ahead on 6 papers, tied on 7, behind on 6.
+
+Reading: the base model is already a strong technical reviewer; the guide does not raise recall, but it calibrates strength-of-evidence judgements much better. Neither arm predicts eLife's significance label. Both miss interpretive and biological concerns (evolutionary overreach, novelty, biological plausibility read from inside the field) and requests to compare with the field's gold-standard method; two lines were added to REVIEWER.md for these. On papers eLife judged mildly, both reviewers were harsher and still substantive, so recall understates them there. n = 19-20: treat as preliminary.

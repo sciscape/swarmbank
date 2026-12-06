@@ -20,6 +20,7 @@ Reruns usually match. Reversals come from elsewhere: the estimator stored in a r
 - **Feed the test a known answer.** A null means something only if a real effect would have scored above it. If a planted signal also "fails", the test cannot tell signal from none, and every claim built on it falls.
 - **Score the rule as frozen.** In the unit the plan named, every branch. If a criterion moved, say which way the move pushed the pass rate and whether it moved before or after the result was seen. Audit a pass as hard as a fail.
 - **Ask what the test can distinguish.** Two hypotheses that predict the same data are not separated by agreeing with one of them. Say what would.
+- **Compare with the field's gold standard.** Ask what the established method, paradigm or experiment would be, and whether the work was compared with it. Reviewers who read closely still forget to ask.
 - **Rank by consequence.** A finding is major if it changes a verdict, a number in the abstract, or the title. Everything else is a note.
 
 ## Is it worth finding?
@@ -28,6 +29,7 @@ Reruns usually match. Reversals come from elsewhere: the estimator stored in a r
 
 - **Which hypothesis does this kill, and who held it?** Name them. A null earns a page only if a positive control shows the bar was reachable and the bound rules out an effect someone cared about.
 - **Is it already known?** "Not novel" without a reference is noise. Cite the paper and the figure, and check which way priority runs. Then say whether what remains is worth a paper.
+- **Read it from inside its field, not only from your own lens.** A statistically clean argument can still be biologically implausible, or overreach in interpretation (an evolutionary story, a claim of novelty, a mechanism the data do not reach). These interpretive concerns are the ones careful reviewers most often miss.
 - **What does it open?** Name the questions the result makes cheap. Your best sentence is often a rival explanation that the data in hand can test. Offer it as the next experiment, not as a limitation to confess. If it could flip the headline, it outranks all polish.
 
 ## Can a reader find it?
