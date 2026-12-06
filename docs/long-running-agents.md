@@ -19,7 +19,7 @@ Many short agents, each answering one prescribed question, produced correct but 
 
 - A reviewer visits every few hours (we use three), reads the notebook, tree, findings and any draft, and writes one prose entry in `FEEDBACK.md`: a verdict on the direction (continue, sharpen, pivot, write up), then numbered points marked blocking or not, with references for anything "already known".
 - The agent answers every point in `RESPONSES.md`: what it changed, or why not. Feedback is a colleague's argument, not an order.
-- The reviewer follows `REVIEWER.md` (in this repo's `docs/reviewer/`) and the taste charter.
+- The reviewer follows The Reviewer (https://sciscape.io/md/REVIEWER.md; evidence in `docs/reviewer/REVIEWER_REFERENCE.md`) and the taste charter.
 
 ## Papers
 
